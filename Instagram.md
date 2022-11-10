@@ -7,6 +7,8 @@ Instagram is owned by a company formerly known as Facebook but is now called Met
 
 # Security Concerns
 
+Selling personal data to 3rd party 
+
 ## [[ Instagram (Desktop) ]]
 
 ## [[ Instagram (IOS) ]]

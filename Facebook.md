@@ -9,6 +9,6 @@ Facebook is owned by a company formerly known as Facebook but is now called Meta
 ### Facebook and Cambridge Analytica
 **Summary** In 2010 millions of users' personal data was being collected without consent by Cambridge Analytica. This information was mainly used for political advertising. Taking data like gender, ethnicity, age, and other information. Links to this can allegedly be seen in the assistance of the 2016 presidential campaign as well as the Brexit referendum. 
 
-# [[Facebook on IOS]]
-# [[Facebook on Desktop]]
-# [[Facebook on Android]]
+# [[Facebook (IOS)]]
+# [[Facebook (Desktop)]]
+# [[Facebook (Android)]]

@@ -1,2 +1,2 @@
-Welcome to the IT-Course wiki!
+Welcome to the IT-Course wiki!  
 [[Social Media Safety Course]]

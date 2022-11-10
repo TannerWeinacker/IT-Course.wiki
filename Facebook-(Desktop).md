@@ -28,6 +28,14 @@ The Facebook activity consists of your postings. Settings that can be changed ar
 #### [[Do you want search engines outside of Facebook to link to your Profile?]]
 - With this setting enabled, If someone were to look up your name on Google, your Facebook page would appear in the search results. If the setting is disabled, your account will not appear, however, this change will not immediately take place, there will need to be some time for the search engine to update with this request. 
 
+# How You Get Message Request
+- In this section, you will be able to decide if you get a message request from the account you are not friends with or if it will immediately start chatting with you. This setting can be changed for the Public, Friends of Friends, and accounts on Instagram
+
+#### [[ Potential connections]]
+- This is the friends of friends option. Since there could be a potential bond of trust with the account, this setting by default is set to chat. Meaning that the user can send you a direct message and start chatting with you, sending you a notification that you got a new message.
+### Other people
+- In this section, you can decide if you get a message request or an immediate chat with Facebook and Instagram accounts that you are not already connected with. 
+
 # Two-Factor Authentication
 Two-Factor Authentication (2FA) is a security setting that if enabled will require an access code for logging into that account.  
 ## Why is Two-Factor Authentication important?

@@ -28,3 +28,10 @@ The Facebook activity consists of your postings. Settings that can be changed ar
 #### [[Do you want search engines outside of Facebook to link to your Profile?]]
 - With this setting enabled, If someone were to look up your name on Google, your Facebook page would appear in the search results. If the setting is disabled, your account will not appear, however, this change will not immediately take place, there will need to be some time for the search engine to update with this request. 
 
+# Two-Factor Authentication
+Two-Factor Authentication (2FA) is a security setting that if enabled will require an access code for logging into that account.  
+## Why is Two-Factor Authentication important?
+Two-Factor Authentication is a security practice that when enabled, deters unauthorized logins on your account. This means, when an attempt to login into your account is made, a code is required.
+## How Two-Factor Authentication works
+A code will be sent to the phone number that you have listed. This code will be required for the login to be successful, without the code, there is no way for the user to log in. An alternative is using a security app like "Google Authenticator".  
+Google Authenticator will produce random codes every minute and when the tied account attempts to log in, the current code on the application must be entered. 

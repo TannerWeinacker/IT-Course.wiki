@@ -1,5 +1,5 @@
 # Facebook Desktop
-## Activity
+## Privacy
 The Facebook activity consists of your postings. Settings that can be changed are "Who can see your future posts?", "Review all your posts and things you're tagged in", "Limit the audience for posts you've shared with friends of friends or public?", "Who can see the people, Pages, and lists you follow?"  
 
 #### [[Who can see your future posts?]]

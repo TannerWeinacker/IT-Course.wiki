@@ -12,6 +12,10 @@
 
 ## [[ BeReal ]]
 
+## [[ Youtube ]]
+
+## [[ Discord ]]
+
 ## [[ Other ]]
 
 

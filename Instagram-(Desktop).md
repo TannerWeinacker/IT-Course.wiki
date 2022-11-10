@@ -1,7 +1,7 @@
 # Desktop Overview
 In this section, there will be videos and screenshots of how to secure an Instagram account using the desktop website, along with some other useful features!
 
-## Instagram Supervision
+# Instagram Supervision
 - An invitation can be sent to invite another existing account to be supervised.
 #### What can a supervised account do?
 - Anything that a regular account can do!
@@ -15,4 +15,15 @@ In this section, there will be videos and screenshots of how to secure an Instag
 - See the accounts search history
 - See the accounts messages/messaging activity
 - Cannot delete the account
-- Cannot change the password of the account
+- Cannot change the password of the account  
+## [[How to set up Supervision]]
+
+# Privacy Settings & Security
+#### Why are privacy settings important?
+- Privacy settings are important because they determine whether or not an account is private, show online status, and even add 2FA( Two-Factor Authentication)
+
+## What is a private account?
+- A private account is a normal Instagram account, however, the photos and videos posted are not public. 
+- Accounts that are private will have the ability to approve or deny followers
+- Existing followers will not be affected
+## Making your account private

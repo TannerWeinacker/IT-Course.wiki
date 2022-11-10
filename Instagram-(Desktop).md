@@ -26,4 +26,12 @@ In this section, there will be videos and screenshots of how to secure an Instag
 - A private account is a normal Instagram account, however, the photos and videos posted are not public. 
 - Accounts that are private will have the ability to approve or deny followers
 - Existing followers will not be affected
-## Making your account private
+#### [[ Making your account private ]]
+
+## [[ Comments ]]
+- Instagram allows for an account to allow comments that meet certain criteria, such as:  
+    -  "People You Follow", "Your Followers", "People you follow and your followers"  
+- **I recommend only allowing comments from people you follow and your followers, this will minimize the amount of unwanted/malicious comments.**
+### [[ Comment Filtering ]]
+-  Comments can also be filtered to be hidden if they contain a specific keyword.
+- You can either specify keywords or use a list of commonly reported keywords.

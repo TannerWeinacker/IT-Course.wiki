@@ -33,7 +33,7 @@ The Facebook activity consists of your postings. Settings that can be changed ar
 
 #### [[ Potential connections]]
 - This is the friends of friends option. Since there could be a potential bond of trust with the account, this setting by default is set to chat. Meaning that the user can send you a direct message and start chatting with you, sending you a notification that you got a new message.
-### Other people
+### [[Other people]]
 - In this section, you can decide if you get a message request or an immediate chat with Facebook and Instagram accounts that you are not already connected with. 
 
 # Two-Factor Authentication

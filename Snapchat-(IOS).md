@@ -15,6 +15,13 @@
 - Allowing any user to view a story essentially makes the photos posted on your Snapchat story public to the entire Snapchat user database. Altering the setting can allow for a more secure form of posting. The setting can be altered to only allow friends to view the story and beyond that, you are able to block certain friends from viewing stories. 
 #### [[Editing the View My Story Setting]]
 
+## See Me in Quick Add
+- The Quick Add setting can either be enabled or disabled. Allowing your account to appear in other Snapchat user's quick add recommendations
+### What is Quick Add?
+- Quick Add is a feature that Snapchat offers to enable users an easier time to find mutual friends. Quick Add will recommend connecting with friends with which you have mutual connections, as well as connecting with other random Snapchat users.
+### Why is the "See Me in Quick Add" setting important?
+- Quick add may be a great way to connect with mutual friends, however, Snapchat has been experiencing an issue with spam accounts. Having Quick Add enabled will enable these spam accounts easier access to your account's username, resulting in friend requests from many spam accounts. 
+#### [[Editing the See Me in Quick Add Setting]]
 
 # Location
 

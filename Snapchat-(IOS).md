@@ -23,6 +23,19 @@
 - Quick add may be a great way to connect with mutual friends, however, Snapchat has been experiencing an issue with spam accounts. Having Quick Add enabled will enable these spam accounts easier access to your account's username, resulting in friend requests from many spam accounts. 
 #### [[Editing the See Me in Quick Add Setting]]
 
+## Ad Preferences
+- Ad Preferences determine how your Snapchat data is handled in regard to Advertisements. Snap and third-party ad partners use information about you for advertising purposes both on and off Snapchat.
+
+### Ad Options
+Audience-Based:   
+- Ads that are targeted based on audience lists received from advertisers and other partners. 
+    - If an advertiser already has information on you, like an email address, they might send Snapchat relevant information about you for a more targeted ad
+
+### Why are Ad Preferences important?
+- Stating whether or not an app can use your personal information will determine how targeted Ads will work for you. If you have a child and these settings are enabled, advertisements will be marketed toward them, enticing them to spend money or download other applications. These other applications are not always as legitimate as an application like Snapchat. Sometimes these advertised applications will be games that are built around trying to get children to spend money or spend a preposterous amount of time using it. 
+- In consenting to Snapchat to use your information with their third-party advertisers, you are also consenting to the third-party advertisers 
+- If these settings are enabled, third-party ad partners will also be able to sell your data to other companies. So no matter the site or application that is used, the advertisements will be geared toward the individual.  
+
 # Location
 
 #

@@ -31,5 +31,20 @@
 
 ### Email Notifications
 - An email notification will function the same as a regular email. You will receive an email anytime something new appears in your youtube feed.
+- Email notifications can also include information about youtube updates, youtube premium updates, and youtube kids updates.
 ### Why are "Email notifications" important
+The Email notification settings can grant youtube permission to send the attached email notifications based on set preferences. By default the preferences are all set to enabled, this can create spam as well as unwanted notifications.
+#### [[Email Notifications]]
+
+# Billing and payments
+## What can you purchase on youtube?
+Youtube allows users to purchase a "membership" to various youtube creators. Part of the proceeds of the membership will go to the creator, while the rest will be taken by youtube.
+### "Quick purchase"
+The quick purchase setting allows the account to purchase a membership or ______ without any confirmation.
+- The quick purchase setting is disabled by default
+### Why is the "Quick Purchase" setting important?
+This setting can be the difference between a moderated purchase and an accidental purchase.
+#### [[Billing and Payments]] 
+
+
 

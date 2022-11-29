@@ -21,10 +21,10 @@
 
 # Notifications
 
-### Desktop notifications
-## What are "Desktop notifications"
+## Desktop notifications
+### What are "Desktop notifications"
 - These are notifications that will appear on your computer even when you are not using youtube. If you are using windows, this will appear in the bottom right of the screen, if you are using an Apple product, this will appear in the top right of the screen.
-## Why are "Desktop notifications" important
+### Why are "Desktop notifications" important
 - Customizing whether or not you receive notifications from youtube can provide up-to-date information on events or content posted, providing a source of curated and relevant information!
 #### Enable [[Desktop Notification]]
 #### Manage [[Notification Preferences]]

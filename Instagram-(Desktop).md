@@ -36,11 +36,11 @@ In this section, there will be videos and screenshots of how to secure an Instag
 -  Comments can also be filtered to be hidden if they contain a specific keyword.
 - You can either specify keywords or use a list of commonly reported keywords.
 
-# Two-Factor Authentication
+## Two-Factor Authentication
 Two-Factor Authentication (2FA) is a security setting that if enabled will require an access code for logging into that account.  
-## Why is Two-Factor Authentication important?
+### Why is Two-Factor Authentication important?
 Two-Factor Authentication is a security practice that when enabled, deters unauthorized logins on your account. This means, when an attempt to login into your account is made, a code is required.
-## How Two-Factor Authentication works
+### How Two-Factor Authentication works
 A code will be sent to the phone number that you have listed. This code will be required for the login to be successful, without the code, there is no way for the user to log in. An alternative is using a security app like "Google Authenticator".  
 Google Authenticator will produce random codes every minute and when the tied account attempts to log in, the current code on the application must be entered. 
 

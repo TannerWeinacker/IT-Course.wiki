@@ -37,8 +37,9 @@ Audience-Based:
 - If these settings are enabled, third-party ad partners gain the ability to sell your data to other companies. So no matter the site or application that is used, the advertisements will be geared toward the individual.  
 
 # Location
-Snapchat location, if enabled, will update live on the section of the app known as "SnapMaps". This section of the app provides a map of the world that provides an updated location of any friend on Snapchat.  
-**A few things to note about SnapMaps**
+Snapchat location, if enabled, will update live on the section of the app known as "SnapMaps". This section of the app provides a map of the world that provides an updated location of any friend on Snapchat. 
+
+### A few things to note about SnapMaps
 - SnapMaps can be disabled
 - Locations are updated live if the user gives Snapchat permission to track location at all times
    - The permissions can be changed to provide location only when the app is being used or to not provide location data at all

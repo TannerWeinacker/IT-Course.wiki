@@ -38,7 +38,12 @@ The library is a section of youtube where you can view your history, watch later
 Watch later is a feature on youtube where you can save a video to watch later.
 - If a video is marked for "watch later", it will be added to a list that can be referenced anytime under the library section
 ## Playlists
+Playlists are a collection of videos that are either created by other users or yourself.   
 
+Usecase of playlists:
+- A music playlist
+- Your favorite funny videos
+- Education videos on one topic
 # Youtube Premium
 **Youtube Premium is a paid subscription.** Premium removes ads for the account and provides you with a few other features.
 - Play videos in the background  

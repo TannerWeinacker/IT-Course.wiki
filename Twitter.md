@@ -1,5 +1,5 @@
 # Your account
-The "Your Account" section provides users with sections regarding account information, changing your password, downloading your data, TweetDeck Teams, and deactivating your account.
+The "Your Account" section provides users with sections regarding `account information`, `changing your password`, `downloading your data`, `TweetDeck Teams`, and `deactivating your account`.
 ## Account Information
 Under the account information section users are able to:
 - Change username
@@ -10,22 +10,19 @@ Under the account information section users are able to:
 
 ***
 
-**Protect your tweets**  
+**`Protect your tweets`**  
 By default your Tweets are public; anyone can view and interact with your tweets. When a user protects their Tweets, they are essentially making their account private.
 - If protected Tweets are enabled, only users who follow you will be able to view and interact with your Tweets.
 - Content in which you post may still be downloaded or shared even if your Tweets are protected
 
-***
-
-**Photo Tagging**  
+**`Photo Tagging`**  
 Photo tagging allows people to tag your account when they Tweet and image. This setting can be changed to either:
 - Anyone can tag you
 - Only people you follow can tag you
 
-***
 
-**Download an archive of your data**  
-Twitter allows a user to request account data in regards to, account information, account history, apps and devices, account activity, interest, and Ads data. Download this data from Twitter as well as Periscope data.
+**`Download an archive of your data`**  
+Twitter allows a user to request account data in regards to, `account information`, `account history`, `apps and devices`, `account activity`, `interest`, and `Ads data`. Download this data from Twitter as well as Periscope data.
 
 *** 
 
@@ -53,9 +50,78 @@ TweetDeck's teams allow multiple people to share a Twitter account without havin
 Manages accounts security from 2FA to Apps and sessions to connected accounts.
 ## Security
 Accounts security consists of 2FA and additional password protection
--
--
+- two-factor authentication
+- Additional password protection 
 
+*** 
+
+**Additional password protection**  
+If this setting is enabled, you will need to have an email and phone number attached to the specified account to request a reset password link or code. 
+
+***
+
+## Apps and sessions
+Apps and sessions will provide users with information about the devices the account is signed in on and the connected apps. Some example apps include:
+- Tweetbot: a Twitter connected app that enables the ability to view Twitter polls, cards, and more tweet data
+- Tweet Logix: Offering a simple, fast and highly customizable Twitter experience. User can filter out users, keywords, phrases, retweets, and much more depending on what they want.
+
+## Connected accounts
+Users can disconnect the Google or Apple accounts that are connected to their twitter account.
+
+***
+***
+
+# Privacy and Safety
+The Privacy and Safety section includes a lot of customizable options about your `Twitter activity` and `Data sharing and personalization`.
+## Twitter activity
+This subsection includes, `Audience and tagging`, `Your Tweets`, `Content you see`, `Mute and Block`, `Direct Messages`, `Spaces`, and `Discoverability and contacts`
+
+***
+
+**`Audience and tagging`**  
+
+**Photo Tagging**    
+Photo tagging allows people to tag your account when they Tweet and image. This setting can be changed to either:
+- Anyone can tag you
+- Only people you follow can tag you
+
+***
+
+**`Your Tweets`**  
+
+**Mark media you Tweet as having material that may be sensitive**  
+If enabled, material posted by your account will be marked as sensitive, containing information or images that not all audiences want to see.  
+**Add location information to your tweets**  
+When this setting is enabled, your location will be added to all of the posts that you tweet.
+- This feature is off by default
+- Precise location can be enable to add a location of a city or neighborhood onto your tweet. 
+- If Tweet with location is enabled, third-party applications may store this data for their purposes
+- Location can include the precise longitude and latitude of a photos location at the time of capture or a deceives location at the time of tweet
+
+***
+
+**`Content you see`**  
+In this section, you may view the `Topics` you follow, `Interests` you have selected, `Explore settings`, and `Search settings`  
+- There is an option to enable "Display media that may contain sensitive content", which by default, is turned off.   
+**`Explore Settings`**  
+To show content in your current location.
+- Tweets and events going on that are around your currently location will show up within the explore tab of twitter
+
+**`Search Settings`**  
+To determine if you see sensitive content or content from users that you have blocked.  
+- If enabled, users can prevent sensitive content from displaying in the search results
+- In the Twitter search user can lookup up accounts, Tweets, and ongoing conversation.
+- If the "Remove blocked and muted accounts" settings are enabled, user are able to prevent blocked accounts tweets and conversations from appearing in their search results
+
+***
+
+
+
+
+***
+
+**Connected Apps**  
+Connected Apps enables third party applications or services to enhance your twitter experience  
 # Two-Factor Authentication
 Two-Factor Authentication (2FA) is a security setting that if enabled will require an access code for logging into that account.  
 ### Why is Two-Factor Authentication important?

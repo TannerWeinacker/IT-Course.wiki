@@ -16,6 +16,8 @@
 
 ## [[ Discord ]]
 
+## [[Twitter]]
+
 ## [[ Other ]]
 
 

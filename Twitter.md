@@ -80,7 +80,7 @@ This subsection includes, `Audience and tagging`, `Your Tweets`, `Content you se
 
 **`Audience and tagging`**  
 
-**Photo Tagging**    
+Photo Tagging    
 Photo tagging allows people to tag your account when they Tweet and image. This setting can be changed to either:
 - Anyone can tag you
 - Only people you follow can tag you
@@ -115,10 +115,35 @@ To determine if you see sensitive content or content from users that you have bl
 
 ***
 
-
-
+**`Mute and Block`**  
+What are blocked accounts?  
+- Blocked accounts will not be able to interact with your account at all, they will be prevented from seeing your accounts page, Tweets, followers, and likes. 
+- Blocked accounts cannot directly DM or respond to any of your tweets.
+What are muted accounts?  
+ - Muted accounts are not necessarily blocked accounts since they can still message your account but, the muted accounts tweets will not show up in your feed.
+What are Muted Notification?
+- Muted notifications allows you to mute notification from a variety of sources:
+   - Account you do not follow
+   - Accounts who do not follow you
+   - Brand new accounts
+   - Accounts who have default profile photos
+   - Accounts who haven't confirmed their emails
+   - Accounts who haven't confirmed their phone number
+This will not affect people you follow.  
+What are Muted words?  
+Muted words are set words by a user that will prevent notifications about a Tweet or event if the content contains the specified word.
 
 ***
+
+**`Direct Messages`**
+By default direct messages will prevent anyone from sending a message request. The only people who can initiate a DM conversation with your account are the people that you follow.
+- Edit read receipts
+- Filter low-quality messages: messages that have been detected as being potentially spam or low-quality
+   - These request will still be sent to the account, however, they will be placed in a separate inbox
+
+***
+
+## Data sharing and personalization 
 
 **Connected Apps**  
 Connected Apps enables third party applications or services to enhance your twitter experience  

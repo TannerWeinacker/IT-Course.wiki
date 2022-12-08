@@ -1,9 +1,54 @@
-# Location Information
+# Your account
+The "Your Account" section provides users with sections regarding account information, changing your password, downloading your data, TweetDeck Teams, and deactivating your account.
+## Account Information
+Under the account information section users are able to:
+- Change username
+- Add phone number
+- Change email
+- Protect tweets
+- Change other various personal information settings 
 
-## Location tweets
+***
 
-# Direct Messages
+**Protect your tweets**  
+By default your Tweets are public; anyone can view and interact with your tweets. When a user protects their Tweets, they are essentially making their account private.
+- If protected Tweets are enabled, only users who follow you will be able to view and interact with your Tweets.
+- Content in which you post may still be downloaded or shared even if your Tweets are protected
 
-# Audeience and tagging
+***
 
-# Discoverability
+**Photo Tagging**  
+Photo tagging allows people to tag your account when they Tweet and image. This setting can be changed to either:
+- Anyone can tag you
+- Only people you follow can tag you
+
+***
+
+**Download an archive of your data**  
+Twitter allows a user to request account data in regards to, account information, account history, apps and devices, account activity, interest, and Ads data. Download this data from Twitter as well as Periscope data.
+
+*** 
+
+**TweetDeck**  
+TweetDeck's teams allow multiple people to share a Twitter account without having to share a password.  Member can log into TweetDeck with their own twitter account and will be able to view and interact with the shared account. TweetDeck has a hiearchy of permissions:  
+
+**Owner**
+- Can manage password, phone number and login verification settings
+- Can invite other to access the account as admins or contributors
+- Can take action on behalf of the account (Tweet, Retweet, Direct Message, like, etc.), schedule Tweets, create lists, and build collections
+
+**Admin**  
+- Can invite others to access the account as admins or contributors
+- Can take action on behalf of the account (Tweet, Retweet, Direct Message, like, etc.), schedule Tweets, create lists, and build collections
+
+**Contributor**  
+- Can take action on behalf of the account (Tweet, Retweet, Direct Message, like, etc.), schedule Tweets, create lists, and build collections
+
+***
+
+***
+
+
+# Security and account access
+Manages accounts security from 2FA to Apps and sessions to connected accounts.
+## Security

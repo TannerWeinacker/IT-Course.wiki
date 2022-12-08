@@ -12,7 +12,6 @@ Comments are user-generated responses to videos or shorts.
 Youtube shorts are short videos uploaded by content creators in an attempt to resemble short video templates such as TikTok, Instagram reels, or Snapchat Spotlight 
 - Youtube shorts are maximum 60 seconds in length
 - Youtube shorts will automatically adjust content based on likes or view time
-- 
 
 
 ## Subscribtions
